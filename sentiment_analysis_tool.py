@@ -706,24 +706,18 @@ class SentimentAnalysisTool:
         self.history = []
         self.is_model_trained = False
         
-    def train_model(self, model_type='logistic_regression', n_samples=150):
-        """Train the sentiment model"""
+    def train_model(self, model_type='logistic_regression', n_samples=1000):
+        print(f"Training with {n_samples} samples...")  # Debug line
         self.classifier = SentimentClassifier(model_type=model_type)
         texts, labels = self.dataset_manager.get_training_data(n_samples=n_samples)
+        print(f"Actual samples: {len(texts)}")  # Debug line
+        print(f"Positive: {labels.count('positive')}, Negative: {labels.count('negative')}, Neutral: {labels.count('neutral')}")
         accuracy = self.classifier.train(texts, labels)
         self.is_model_trained = True
-        
-        test_texts, test_labels = self.dataset_manager.get_test_data(n_samples=30)
-        eval_results = self.classifier.evaluate(test_texts, test_labels)
-        
-        return {
-            'model_type': model_type,
-            'training_accuracy': round(accuracy, 4),
-            'test_accuracy': eval_results['accuracy'],
-            'classification_report': eval_results['classification_report'],
-            'confusion_matrix': eval_results['confusion_matrix']
-        }
-    
+        print(f"Training accuracy: {accuracy}")  # Debug line
+        return accuracy
+
+
     def analyze_single(self, text):
         """Analyze a single text"""
         if not self.is_model_trained:
