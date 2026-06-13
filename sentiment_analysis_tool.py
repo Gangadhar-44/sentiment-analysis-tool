@@ -233,8 +233,6 @@ class SentimentClassifier:
 # DATASET MANAGER
 # ============================================================
 class DatasetManager:
-    """Generate and manage demo datasets"""
-
     def __init__(self):
         self.sample_reviews = {
             'positive': [
@@ -247,7 +245,27 @@ class DatasetManager:
                 "Superb quality, exceeded my expectations completely.",
                 "Incredible value for money. Will definitely buy again.",
                 "The team was so helpful and professional. Great job!",
-                "Beautiful packaging and the product works perfectly."
+                "Beautiful packaging and the product works perfectly.",
+                "I'm so happy with this purchase. Five stars!",
+                "Amazing features and very user-friendly interface.",
+                "Top-notch quality, I couldn't be more satisfied.",
+                "Excellent performance, runs smoothly without any issues.",
+                "Wonderful experience, the staff was incredibly friendly.",
+                "Perfect gift for my family, they all loved it!",
+                "Brilliant design, very intuitive and easy to use.",
+                "Fast shipping and the item arrived in perfect condition.",
+                "Love love love this! Best decision ever.",
+                "Exceptional quality, you can tell it's well-made.",
+                "Great value, much better than competitors.",
+                "So impressed with the attention to detail.",
+                "Reliable and efficient, exactly what I needed.",
+                "The colors are beautiful and vibrant in person.",
+                "Smooth transaction, will shop here again for sure.",
+                "This exceeded all my expectations, truly remarkable.",
+                "Very comfortable and stylish, my new favorite!",
+                "Clean, modern design that fits perfectly in my home.",
+                "Helpful instructions made setup a breeze.",
+                "Friendly support team resolved my issue quickly."
             ],
             'negative': [
                 "Terrible product, complete waste of money.",
@@ -259,7 +277,27 @@ class DatasetManager:
                 "Hate this product. Doesn't work as advertised.",
                 "Slow delivery and damaged packaging. Avoid at all costs.",
                 "Completely useless, doesn't do what it claims.",
-                "Very frustrating experience, regret this purchase."
+                "Very frustrating experience, regret this purchase.",
+                "Cheap materials, fell apart within a week.",
+                "Misleading product images, looks nothing like it.",
+                "Waste of time and money. Do not recommend.",
+                "The app crashes constantly, very annoying.",
+                "Unprofessional behavior from the support team.",
+                "Overpriced for what you get, total ripoff.",
+                "Broken on arrival, terrible packaging job.",
+                "False advertising, features don't exist.",
+                "Difficult to use and confusing interface.",
+                "Dirty and used item sent as 'new'. Unacceptable.",
+                "Took forever to arrive and wrong item sent.",
+                "The worst quality I've ever seen in a product.",
+                "Customer service hung up on me twice. Rude!",
+                "Doesn't fit properly, sizing is completely off.",
+                "Stopped working after just two uses. Garbage.",
+                "Hidden fees made it much more expensive.",
+                "The color faded after first wash. Terrible.",
+                "No instructions included, impossible to assemble.",
+                "Scratched and dented, clearly not new.",
+                "Worse than the previous version, downgraded."
             ],
             'neutral': [
                 "The product is okay, nothing special but works.",
@@ -271,7 +309,27 @@ class DatasetManager:
                 "It works as expected, no complaints.",
                 "Reasonable quality for what you pay.",
                 "Functional but lacks any standout features.",
-                "Met my minimum requirements, that's about it."
+                "Met my minimum requirements, that's about it.",
+                "The item arrived in standard packaging.",
+                "It's a basic model, good for beginners.",
+                "Performs adequately under normal conditions.",
+                "The size is standard, fits most spaces.",
+                "Average customer service, got the job done.",
+                "It's comparable to similar products on market.",
+                "The instructions were clear and straightforward.",
+                "Standard warranty terms, nothing exceptional.",
+                "It does the job but doesn't impress.",
+                "Middle of the road quality and pricing.",
+                "The design is plain but functional.",
+                "Acceptable performance for casual use.",
+                "The color is exactly as shown in pictures.",
+                "Shipping was standard, took about a week.",
+                "It's a reliable product with no surprises.",
+                "The material is common, nothing unique.",
+                "Works fine but I expected a bit more.",
+                "The package included all listed components.",
+                "Standard features set, meets industry norms.",
+                "It's practical and gets daily tasks done."
             ]
         }
 
@@ -288,13 +346,6 @@ class DatasetManager:
 
     def get_test_data(self, n_samples=30):
         return self.get_training_data(n_samples=n_samples)
-
-    def get_social_media_samples(self):
-        return [
-            {"text": "Just tried the new restaurant downtown! Amazing food!", "sentiment": "positive"},
-            {"text": "Another delayed flight... this airline is the worst", "sentiment": "negative"},
-            {"text": "Working from home today. Pretty standard Tuesday.", "sentiment": "neutral"}
-        ]
 
 
 # ============================================================
