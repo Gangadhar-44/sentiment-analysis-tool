@@ -1,33 +1,38 @@
 # 🧠 Sentiment Analysis Tool
 
-A machine learning web application that analyzes customer reviews and social media comments to determine sentiment polarity (positive, negative, neutral) with real-time visualization.
+A machine learning web app that reads text and tells you if people are happy, angry, or neutral — like a mood detector for reviews.
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![Flask](https://img.shields.io/badge/Flask-2.0-green)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.0-orange)
+![Render](https://img.shields.io/badge/Render-Live-green)
+
+## 🌐 Live Demo
+
+**[👉 Try it here: sentiment-analysis-tool-j6ok.onrender.com](https://sentiment-analysis-tool-j6ok.onrender.com)**
 
 ## ✨ Features
 
-- 🔍 **Single Text Analysis** — Real-time sentiment with confidence scores
-- 📦 **Batch Processing** — Analyze multiple texts simultaneously
-- 📱 **Social Media Support** — Emoji, hashtag, and mention detection
-- 📊 **Rich Visualizations** — Pie charts, bar graphs, word frequency
-- 🤖 **ML Models** — Logistic Regression, Naive Bayes, Random Forest
-- 💡 **Smart Insights** — Automated actionable recommendations
+- 🔍 Single text analysis with confidence scores
+- 📦 Batch processing
+- 📊 Real-time sentiment classification
+- 💡 Lexicon-based scoring
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
 | Python | Core language |
-| Scikit-learn | Machine learning (TF-IDF + Logistic Regression) |
-| Flask | Web server & API |
-| HTML/CSS | Frontend interface |
-| Matplotlib | Data visualization |
+| Flask | Web server |
+| HTML/CSS | Frontend |
 
 ## 🚀 Quick Start
 
-### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/sentiment-analysis-tool.git
-cd sentiment-analysis-tool
+# Install dependencies
+pip install -r requirements.txt
+
+# Run locally
+python sentiment_analysis_tool.py
+
+# Open browser
+http://localhost:5000
